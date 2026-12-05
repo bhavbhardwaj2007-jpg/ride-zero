@@ -1,42 +1,39 @@
-RIDE ZERO — STARTER WEBSITE
+RIDE ZERO — STARTER WEBSITE (redesigned)
 
-This is a front-end learning prototype built with plain HTML, CSS and JavaScript.
+Plain HTML, CSS and JavaScript. No build step.
 
 HOW TO RUN
 1. Extract the ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html to open it in Chrome or Edge.
-   Better option: open the folder in VS Code and use the Live Server extension.
+2. Open the folder and double-click index.html (Chrome or Edge).
+   Better: open the folder in VS Code and use Live Server.
+   Deploying to Vercel/Netlify/GitHub Pages: upload the whole folder as-is.
 
 FILES
-- index.html: website structure
-- style.css: design and responsive layout
-- script.js: place search (Photon), route distance/time (OSRM), and Uber/Rapido/Google Maps links
+- index.html : page structure
+- style.css  : all design (colours/spacing are variables at the top of the file)
+- script.js  : place search (Photon), route (OSRM), fare estimates, map, menu, animations
+- assets/    : logo files (mark, wordmark light/dark, full logo, icons, social image)
+- favicon.ico
+
+DESIGN NOTES
+- One accent colour taken from the logo (--accent / --btn in style.css).
+- Light and dark themes (follows the device; the moon/sun button overrides it).
+- Motion respects "reduce motion" accessibility settings.
+
+LOGO FILES (assets/)
+- logo-mark.png        the Z + pin symbol (transparent)
+- wordmark-light.png   "RideZero" for light backgrounds
+- wordmark-dark.png    "RideZero" for dark backgrounds
+- logo-full.png        stacked logo (transparent)
+- og-image.png         link-preview image (1200x630)
+- favicon / app icons  favicon.ico, favicon-32.png, apple-touch-icon.png, icon-192.png, icon-512.png
 
 IMPORTANT
-- v2: needs internet. Place search and routing use free public OpenStreetMap-based services meant for light testing; use your own keys/servers before a public launch.
-- Fares are NOT shown yet (the old demo prices were removed).
-- The fares in this prototype are fictional sample values.
-- This project does NOT connect to Uber or Rapido.
-- It does NOT book rides or fetch live driver availability.
-- Do not scrape either provider's app or use private endpoints.
-- Before showing real provider prices or booking rides, obtain the necessary written permissions and approved API/partner access.
-- "Ride Zero" is a temporary working name; check domain and trademark availability before launch.
-
-NEXT DEVELOPMENT STEP
-Replace the demo fare data with a backend API that calls only authorized provider integrations. Keep provider API credentials on the server, never in browser JavaScript.
-
-
-CURRENT LOCATION PICKUP
-- Click "Use my current location" below the pickup field.
-- Your browser will ask for location permission.
-- If allowed, Ride Zero fills the pickup coordinates and attempts to show a readable place name.
-- This works on HTTPS deployments (such as Vercel) or localhost. Browser geolocation usually will not work when opening index.html directly as a file.
-- Location is used in the browser for the route search; this feature does not send it to a Ride Zero account or store it on a server.
-
-FREE ESTIMATED FARES (IMPORTANT)
-- The comparison screen now displays indicative Uber, Ola and Rapido fare ranges.
-- These are Ride Zero calculations using sample base-fare and per-kilometre assumptions; they are NOT live provider quotes or official tariffs.
-- To tune the sample assumptions for your launch city, edit the `estimateRates` object near the route-submit handler in `script.js`.
-- Do not describe these prices as live fares. Confirm all real fares inside the provider apps.
-- The public OSRM demo routing service is for reasonable/testing use and has no uptime guarantee. Review its usage policy before production traffic: https://github.com/Project-OSRM/osrm-backend/wiki/Demo-server
+- Needs internet: place search and routing use free public OpenStreetMap-based services
+  meant for light testing; use your own keys/servers before a public launch.
+- Fares shown are Ride Zero's own indicative estimates from sample rates, NOT live
+  provider prices. Edit the `estimateRates` object near the top of script.js to tune them.
+- This project does NOT connect to Uber, Ola or Rapido, does not book rides, and does not
+  fetch live driver availability. Do not scrape provider apps or use private endpoints.
+- "Ride Zero" is a working name; check domain and trademark availability before launch.
+- "Use my current location" works on HTTPS (e.g. Vercel) or localhost, not from a file:// page.
