@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" fill="none">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6EBBFF"/><stop offset="1" stop-color="#1766E8"/></linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B18BFF"/><stop offset="1" stop-color="#7041D8"/></linearGradient>
+    <linearGradient id="yellow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE58A"/><stop offset="1" stop-color="#F2A900"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E9F6FF"/><stop offset="1" stop-color="#9BC8EF"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <ellipse cx="360" cy="337" rx="300" ry="22" fill="#1C2C50" opacity=".13" filter="url(#shadow)"/>
+  <!-- Car -->
+  <g transform="translate(18 112)">
+    <ellipse cx="130" cy="190" rx="126" ry="13" fill="#1C2C50" opacity=".14"/>
+    <path d="M25 139 40 91q7-22 31-28l42-11q17-5 32 7l44 39 25 8q17 6 20 25l4 30q1 14-14 17H20q-14-4-11-20l4-22q2-13 12-17Z" fill="url(#blue)" stroke="#1555B8" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m76 72 38-10q13-3 23 5l37 32H58l10-20q3-5 8-7Z" fill="url(#glass)" stroke="#D8EEFF" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m140 65 36 34h-29V65Z" fill="#C3E5FA" opacity=".85"/>
+    <path d="M12 139h24m170 0h24" stroke="#DCEBFF" stroke-width="8" stroke-linecap="round"/>
+    <path d="M16 159h24m178 0h18" stroke="#F8FBFF" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="58" cy="172" r="24" fill="#172235"/><circle cx="58" cy="172" r="12" fill="#DDE8F5"/><circle cx="184" cy="172" r="24" fill="#172235"/><circle cx="184" cy="172" r="12" fill="#DDE8F5"/>
+    <path d="M33 119h28" stroke="#EAF7FF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Auto rickshaw -->
+  <g transform="translate(265 72)">
+    <ellipse cx="112" cy="230" rx="111" ry="13" fill="#1C2C50" opacity=".14"/>
+    <path d="M35 69q0-19 19-27l60-23q19-7 31 10l35 49 18 18q10 10 10 25v82q0 13-13 13H28q-13 0-13-13V111q0-21 20-30Z" fill="url(#yellow)" stroke="#C88700" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m54 53 58-22q12-5 19 7l28 42H46l8-27Z" fill="#26354C"/>
+    <path d="M50 88h111v64H40v-48q0-16 10-16Z" fill="url(#glass)" stroke="#FFF0B8" stroke-width="5"/>
+    <path d="M101 89v62" stroke="#D8A12A" stroke-width="5"/>
+    <path d="M16 155h193v45H16z" fill="#F6B91B"/>
+    <path d="M20 170h187" stroke="#FFF0B8" stroke-width="6"/>
+    <circle cx="58" cy="207" r="24" fill="#172235"/><circle cx="58" cy="207" r="11" fill="#DDE8F5"/><circle cx="177" cy="207" r="24" fill="#172235"/><circle cx="177" cy="207" r="11" fill="#DDE8F5"/>
+    <path d="M207 125h13" stroke="#FFF4D1" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Bike -->
+  <g transform="translate(520 154)">
+    <ellipse cx="88" cy="154" rx="83" ry="11" fill="#1C2C50" opacity=".14"/>
+    <circle cx="39" cy="137" r="29" fill="#172235"/><circle cx="39" cy="137" r="15" fill="#DDE8F5"/><circle cx="145" cy="137" r="29" fill="#172235"/><circle cx="145" cy="137" r="15" fill="#DDE8F5"/>
+    <path d="m39 137 36-63 35 63H39l40-44 44 0 22 44" stroke="#343F59" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m74 74 31-4 19 13-25 11-25-5" fill="url(#violet)" stroke="#6137BD" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m99 91 22-23 20 3 9 15-26 2" fill="#242D43" stroke="#171F31" stroke-width="4" stroke-linejoin="round"/>
+    <path d="m120 68 19-22 19 2 11 8" stroke="#343F59" stroke-width="7" stroke-linecap="round"/>
+    <path d="m61 69 21-4 17 5" stroke="#242D43" stroke-width="8" stroke-linecap="round"/>
+    <path d="m103 45 10-10 20 2" stroke="#242D43" stroke-width="7" stroke-linecap="round"/>
+    <path d="m141 51 17 4" stroke="#F7C65B" stroke-width="7" stroke-linecap="round"/>
+    <path d="m84 108 18 0" stroke="#F0F4FA" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- tiny motion accents -->
+  <path d="M68 65h48M82 49h27M600 76h40" stroke="#7CAEFF" stroke-width="4" stroke-linecap="round" opacity=".5"/>
+  <circle cx="650" cy="110" r="5" fill="#9C7BFF" opacity=".7"/><circle cx="240" cy="58" r="4" fill="#72B6FF" opacity=".7"/>
+</svg>
